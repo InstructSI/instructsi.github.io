@@ -72,7 +72,7 @@ The workshop will be held **from 2<sup>nd</sup> to 3<sup>rd</sup> December 2026*
 - 10:15: **ITC *(theory)*** *(seminar room at Chair of Biochemistry)* [Uroš Zavrtanik]
 - 11:00: **nanoDSF+DLS *(theory)*** *(seminar room at Chair of Biochemistry)* [Jošt Hočevar]
 - 12:00: *Lunch break* *(Marijanca canteen)*
-- 13:00: **Measurements (ITC, nanoDSF)** *(Chair of Physical Chemistry (ITC), *Chair of Biochemistry (nanoDSF))*
+- 13:00: **Measurements (ITC, nanoDSF)** *(Chair of Physical Chemistry (ITC), Chair of Biochemistry (nanoDSF))*
 
 **Day 2 (Thursday, Dec 3)**:
 - 9:00: **Interpretation of measured data** (& setup of additional measurements if neccessary)
