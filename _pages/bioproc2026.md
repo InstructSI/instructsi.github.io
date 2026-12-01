@@ -43,7 +43,7 @@ Researchers are kindly invited to a **two-day hands-on Instruct.SI workshop** to
 We will use the following **equipment** during the workshop:
 - nanoDSF: **[NanoTemper Prometheus Panta](https://nanotempertech.com/prometheus-panta/)**
 - mass photometry: **[Refeyn TwoMP](https://refeyn.com/twomp)**
-- isothermal tittration calorimetry: **[Malvern PEAQ ITC](https://www.malvernpanalytical.com/en/products/product-range/microcal-range/microcal-itc-range)**
+- isothermal titration calorimetry: **[Malvern PEAQ ITC](https://www.malvernpanalytical.com/en/products/product-range/microcal-range/microcal-itc-range)**
 - CD spectroscopy: **[Jasco 1500](https://jascoinc.com/products/spectroscopy/circular-dichroism/j-1000-series-models/j-1500-circular-dichroism-spectrophotometer/)**
 
 ![Invitation Bioproc2026]({{ site.url }}{{ site.baseurl }}/assets/images/bioproc2026/bioproc2026-flyer.png)
@@ -66,19 +66,19 @@ The workshop will be held **from 2<sup>nd</sup> to 3<sup>rd</sup> December 2026*
 ## Schedule
 
 **Day 1 (Wednesday, Dec 2)**:
-- 9:00: **Welcome** *(seminar room at Chair of Biochemistry)*
+- 9:00: **Welcome** *(seminar room at Chair of Biochemistry)* – [Miha Pavšič]
 - 9:05: **Short presentations by participants** *(seminar room at Chair of Biochemistry)*
 - 10:00: *Coffee break* *(seminar room at Chair of Biochemistry)*
-- 10:15: **ITC *(theory)*** *(seminar room at Chair of Biochemistry)*
-- 11:00: **nanoDSF+DLS *(theory)*** *(seminar room at Chair of Biochemistry)*
+- 10:15: **ITC *(theory)*** *(seminar room at Chair of Biochemistry)* [Uroš Zavrtanik]
+- 11:00: **nanoDSF+DLS *(theory)*** *(seminar room at Chair of Biochemistry)* [Jošt Hočevar]
 - 12:00: *Lunch break* *(Marijanca canteen)*
 - 13:00: **Measurements (ITC, nanoDSF)** *(Chair of Physical Chemistry (ITC), *Chair of Biochemistry (nanoDSF))*
 
 **Day 2 (Thursday, Dec 3)**:
 - 9:00: **Interpretation of measured data** (& setup of additional measurements if neccessary)
 - 10:45: *Coffee break* *(seminar room at Chair of Biochemistry)*
-- 11:00: **Mass photometry *(theory)*** *(seminar room at Chair of Biochemistry)*
-- 11:45: **CD *(theory)*** *(seminar room at Chair of Biochemistry)*
+- 11:00: **Mass photometry *(theory)*** *(seminar room at Chair of Biochemistry)* [Ana Obaha, Milena Stojkovska Docevska]
+- 11:45: **CD *(theory)*** *(seminar room at Chair of Biochemistry)* [San Hadži]
 - 12:30: *Lunch break* *(Marijanca canteen)*
 - 13:30: **Measurements (MP, CD)** *(Chair of Biochemistry (nanoDSF), Chair of Physical Chemistry (CD))*
 
