@@ -69,7 +69,7 @@ The workshop will be held **from 2<sup>nd</sup> to 3<sup>rd</sup> December 2026*
 - 9:00: **Welcome** *(seminar room at Chair of Biochemistry)* – [Miha Pavšič]
 - 9:05: **Short presentations by participants** *(seminar room at Chair of Biochemistry)*
 - 10:00: *Coffee break* *(seminar room at Chair of Biochemistry)*
-- 10:15: **ITC *(theory)*** *(seminar room at Chair of Biochemistry)* [Uroš Zavrtanik]
+- 10:15: **ITC *(theory)*** *(seminar room at Chair of Biochemistry)* [San Hadži]
 - 11:00: **nanoDSF+DLS *(theory)*** *(seminar room at Chair of Biochemistry)* [Jošt Hočevar]
 - 12:00: *Lunch break* *(Marijanca canteen)*
 - 13:00: **Measurements (ITC, nanoDSF)** *(Chair of Physical Chemistry (ITC), Chair of Biochemistry (nanoDSF))*
@@ -78,7 +78,7 @@ The workshop will be held **from 2<sup>nd</sup> to 3<sup>rd</sup> December 2026*
 - 9:00: **Interpretation of measured data** (& setup of additional measurements if neccessary)
 - 10:45: *Coffee break* *(seminar room at Chair of Biochemistry)*
 - 11:00: **Mass photometry *(theory)*** *(seminar room at Chair of Biochemistry)* [Ana Obaha, Milena Stojkovska Docevska]
-- 11:45: **CD *(theory)*** *(seminar room at Chair of Biochemistry)* [San Hadži]
+- 11:45: **CD *(theory)*** *(seminar room at Chair of Biochemistry)* [Uroš Zavrtanik]
 - 12:30: *Lunch break* *(Marijanca canteen)*
 - 13:30: **Measurements (MP, CD)** *(Chair of Biochemistry (nanoDSF), Chair of Physical Chemistry (CD))*
 
