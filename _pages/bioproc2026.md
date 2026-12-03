@@ -62,6 +62,8 @@ The workshop will be held **from 2<sup>nd</sup> to 3<sup>rd</sup> December 2026*
 - Assist. Jošt Hočevar
 - Assist. Milena Stojkovska Docevska
 - Assist. Uroš Zavrtanik
+- Assist. Maruša Prolič Kalinšek
+- Assist. Jernej Imperl
 
 ## Schedule
 
