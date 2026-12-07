@@ -16,7 +16,7 @@ header:
   actions:
     - label: "Schedule"
       url: "/bioproc2026/#schedule"
-gallery:
+gallery1:
   - url: https://www.fkkt.uni-lj.si
     image_path: /assets/images/logo/ul-fkkt-logo-en-tsp-bd-1200x541.png
     alt: "University of Ljubljana, Faculty of Chemistry and Chemical Technology"
@@ -29,7 +29,23 @@ gallery:
     image_path: assets/images/logo/aris-logo-en-border-500x208.png
     alt: "Slovenian Research And Innovation Agency"
     title: "Slovenian Research And Innovation Agency"
-
+gallery2:
+  - url: /assets/images/bioproc2026/2026-12-02-Bioproc2026-01.jpg
+    image_path: /assets/images/bioproc2026/2026-12-02-Bioproc2026-01.jpg
+    alt: "Jošt Hočevar giving background on nanoDSF and DLS"
+    title: "Jošt Hočevar giving background on nanoDSF and DLS"
+  - url: /assets/images/bioproc2026/2026-12-03-Bioproc2026-01.jpg
+    image_path: /assets/images/bioproc2026/2026-12-03-Bioproc2026-01.jpg
+    alt: "Milena Stojkovska Docevska giving background on mass photometry"
+    title: "Milena Stojkovska Docevska giving background on mass photometry"
+  - url: /assets/images/bioproc2026/2026-12-03-Bioproc2026-02.jpg
+    image_path: /assets/images/bioproc2026/2026-12-03-Bioproc2026-02.jpg
+    alt: "Mass photometry measurements"
+    title: "Mass photometry measurements"
+  - url: /assets/images/bioproc2026/2026-12-03-Bioproc2026-03.jpg
+    image_path: /assets/images/bioproc2026/2026-12-03-Bioproc2026-03.jpg
+    alt: "Zala Živič helping with CD spectroscopy measurements"
+    title: "Zala Živič helping with CD spectroscopy measurements"
 ---
 
 Researchers are kindly invited to a **two-day hands-on Instruct.SI workshop** to **eexplore protein interactions, stability, secondary structure, molecular size and mass** using isothermal titration calorimetry (**ITC**), nano-differential scanning fluorimetry with dynamic light scattering (**nanoDSF+DLS**), circular dichroism spectroscopy (**CD**) and mass photometry (**MP**).
@@ -117,5 +133,9 @@ Applicants will be informed on the status of their application after the aplicat
 **Contact**: <a class="email-link" data-user="miha.pavsic" data-domain="fkkt.uni-lj.si">[email protected]</a>
 <br>
 
+## Few photos from the workshop
+{% include gallery id="gallery2" %}
+
 ## The workshop is organized and supported by
-{% include gallery %}
+{% include gallery id="gallery1" %}
+
