@@ -48,6 +48,17 @@ gallery2:
     title: "Zala Živič helping with CD spectroscopy measurements"
 ---
 
+{% capture notice-text %}
+We are pleased to announce the successful completion of the workshop **Biophysical Protein Characterization**! A short report is available [here](/events/reports/bioproc2026-workshop-report/).
+{% endcapture %}
+
+<div class="notice--info">
+  <h4 class="no_toc">Post-workshop post (2026-12-07)</h4>
+  {{ notice-text | markdownify }}
+</div>
+
+---
+
 Researchers are kindly invited to a **two-day hands-on Instruct.SI workshop** to **eexplore protein interactions, stability, secondary structure, molecular size and mass** using isothermal titration calorimetry (**ITC**), nano-differential scanning fluorimetry with dynamic light scattering (**nanoDSF+DLS**), circular dichroism spectroscopy (**CD**) and mass photometry (**MP**).
 
 **Participants will:**
