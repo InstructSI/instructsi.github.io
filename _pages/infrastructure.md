@@ -71,7 +71,7 @@ At UL FKKT, structural biology-related research is conducted primarily at Chair 
 UL FKKT is a part owner of the Glacios cryo-electron microscope hosted at National Institute of Chemistry.
 
 Some equipment listed above is part of the UL FKKT Centre for Research Infrastructure while smaller pieces are managed by individual chairs. Lists of equipment by faculty units:
-- [Centre for Research Infrastructure](https://fkkt.uni-lj.si/en/research-infrastructure/) of UL FKKT
+- [Centre for Research Infrastructure](https://fkkt.uni-lj.si/en/research/infrastructure-center) of UL FKKT
 - [Chair of Biochemistry](https://fkkt.uni-lj.si/en/departments-and-chairs/department-of-chemistry-and-biochemistry/chair-of-biochemistry)
 - [Chair of Physical Chemistry](https://fkkt.uni-lj.si/en/departments-and-chairs/department-of-chemistry-and-biochemistry/chair-of-physical-chemistry)
 
