@@ -22,7 +22,7 @@ feature_row:
   - image_path: /assets/images/base/how-to-apply-button.png
     alt: "application"
     title: "How to apply"
-    excerpt: "How to apply for funded access to the services offered by [Instruct-ERIC](https://instruct-eric.org/)."
+    excerpt: "How to apply for access, training and funding opportunities offered by [Instruct-ERIC](https://instruct-eric.org/)."
     url: "/application/"
     btn_class: "btn--primary"
     btn_label: "Learn more"
