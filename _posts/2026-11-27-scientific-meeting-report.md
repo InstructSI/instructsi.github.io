@@ -10,7 +10,7 @@ tags:
 ---
 ***English version below***
 
-Poročilo o srečanju »Strukturna biologija v Sloveniji – odprto srečanje konzorcija Instruct.SI« (Kemijski inštitut, Ljubljana, 18. november 2026)
+**Poročilo o srečanju »Strukturna biologija v Sloveniji – odprto srečanje konzorcija Instruct.SI« (Kemijski inštitut, Ljubljana, 18. november 2026)**
 
 Dogodka se je udeležilo približno 35 raziskovalcev iz različnih slovenskih raziskovalnih ustanov. Še posebej nas je razveselila prisotnost številnih raziskovalcev na začetku kariere, kar kaže na njihovo veliko zanimanje za strukturno biologijo in možnosti, ki jih ponuja obstoječa raziskovalna infrastruktura.
 
@@ -22,10 +22,10 @@ Zahvaljujemo se vsem govorcem in udeležencem za njihov prispevek ter se veselim
 
 Fotografije in več informacij [tukaj](https://instruct-eric.si/events/instructsi-scientific-meeting/).
 
+------
 
 
-
-Report on »Structural biology in Slovenia – open meeting of the Instruct.SI consortium« (National Institute of Chemistry, Ljubljana, 18 November 2026) 
+**Report on »Structural biology in Slovenia – open meeting of the Instruct.SI consortium« (National Institute of Chemistry, Ljubljana, 18 November 2026)**
 
 The event brought together approximately 35 researchers from various Slovenian research institutions. We were particularly pleased to welcome many early-career researchers, which demonstrates their strong interest in structural biology and the opportunities offered by the existing research infrastructure.
 
