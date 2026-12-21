@@ -20,7 +20,7 @@ Srečanje je bilo zelo uspešno in je ponudilo odlično priložnost za povezovan
 
 Zahvaljujemo se vsem govorcem in udeležencem za njihov prispevek ter se veselimo prihodnjih priložnosti za srečanja in povezovanje. 
 
-Fotografije in več informacij [tukaj](https://instruct-eric.si/events/instructsi-scientific-meeting/).
+Več informacij [tukaj](https://instruct-eric.si/events/instructsi-scientific-meeting/).
 
 ------
 
@@ -35,4 +35,4 @@ The meeting was a great success and provided an excellent opportunity to connect
 
 We would like to thank all speakers and participants for their contributions and look forward to further opportunities to meet and connect in the future. 
 
-Photos and more info available [here](https://instruct-eric.si/events/instructsi-scientific-meeting/).
+More info available [here](https://instruct-eric.si/events/instructsi-scientific-meeting/).
