@@ -16,6 +16,6 @@ The final part of the programme focused on **data processing and 3D reconstructi
 
 Overall, the workshop offered a concentrated and highly practical experience, allowing participants not only to observe but also to actively perform each stage of the workflow. The positive feedback we received underscores the value of small, skill-focused workshops within the Instruct.SI community. Building on this success, we aim to continue offering advanced, practice-oriented training opportunities to support researchers in Slovenia as they further develop expertise in cryo-electron microscopy.
 
-![SPA 2025 highlight photo]({{ site.url }}{{ site.baseurl }}https://www.ki.si/fileadmin/user_upload/datoteke-D11/Dogodki_in_mini_simpozij/SPA2025/photos/2025-11-12-spa2025_7415q.jpg)
+![SPA 2025 highlight photo](https://www.ki.si/fileadmin/user_upload/datoteke-D11/Dogodki_in_mini_simpozij/SPA2025/photos/2025-11-12-spa2025_7415q.jpg)
 
 More photos are available in the [gallery](/spa2025/#photos).
